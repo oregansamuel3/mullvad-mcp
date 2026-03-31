@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "mullvad": {
+      "command": "/home/hurricane/.local/bin/uv",
+      "args": [
+        "--directory",
+        "/home/hurricane/Documents/projects/mullvad-mcp",
+        "run",
+        "mullvad-mcp"
+      ]
+    }
+  }
+}
